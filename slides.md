@@ -161,3 +161,75 @@ The work done $W$ is positive when the system expands against an external pressu
 </iframe>
 :::
 ::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 1
+**Conditions:**
+- Machine: 1
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Variable:** Part Resistance
+:::
+
+::: {.column width="50%"}
+<iframe
+  data-src='media/plots/xbar_machine1_resistance.html'
+  width='100%'
+  height='500px'
+  style='border:none;'
+  scrolling='no'>
+</iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 2
+**Conditions:**
+- Machine: 2
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Variable:** Part Resistance
+:::
+
+::: {.column width="50%"}
+<iframe
+  data-src='media/plots/xbar_machine2_resistance.html'
+  width='100%'
+  height='500px'
+  style='border:none;'
+  scrolling='no'>
+</iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 3
+**Conditions:**
+- Machine: 3
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Variable:** Part Resistance
+:::
+
+::: {.column width="50%"}
+<iframe
+  data-src='media/plots/xbar_machine3_resistance.html'
+  width='100%'
+  height='500px'
+  style='border:none;'
+  scrolling='no'>
+</iframe>
+:::
+::::
