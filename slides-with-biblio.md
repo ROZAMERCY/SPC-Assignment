@@ -274,5 +274,62 @@ The work done $W$ is positive when the system expands against an external pressu
 ::::
 
 ---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 1
+**Conditions:**
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Analysis:**
+- Subgroup size: 5
+- Process stability monitoring for Machine 1.
+:::
+
+::: {.column width="50%"}
+<iframe data-src='media/plots/xbar_machine1_resistance.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 2
+**Conditions:**
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Analysis:**
+- Subgroup size: 5
+- Process stability monitoring for Machine 2.
+:::
+
+::: {.column width="50%"}
+<iframe data-src='media/plots/xbar_machine2_resistance.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### X-bar Control Chart for Machine 3
+**Conditions:**
+- Pressure: 200 kPa
+- Temperature: 338 K
+
+**Analysis:**
+- Subgroup size: 5
+- Process stability monitoring for Machine 3.
+:::
+
+::: {.column width="50%"}
+<iframe data-src='media/plots/xbar_machine3_resistance.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
 # Bibliography
 <div id="refs"></div>
